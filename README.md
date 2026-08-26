@@ -39,7 +39,7 @@ La aplicación fue probada utilizando WildFly 18.
 
 ![TicTacToe funcionando](captura-tictactoe.png)
 
-## Autora
+## Integrantes
 **Daniel Cordoba**
 **Nicol Tapasco**
 **Alexander Flores**
